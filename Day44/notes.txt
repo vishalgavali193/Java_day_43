@@ -1,0 +1,10 @@
+routing in microservices-
+Routing - directing incoming requests to the appropriate service instance
+
+Routing service provides
+which service
+which instance
+how to balance load
+
+without routing - 
+Hardcoded services URL
